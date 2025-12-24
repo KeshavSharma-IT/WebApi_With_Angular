@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CitiesManager.Web</name>
+    </assembly>
+    <members>
+        <member name="M:CitiesManager.Web.Controllers.v1.CitiesController.GetCities">
+            <summary>
+            get all cities
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CitiesManager.WebAPI.Controllers.v1.AccountController.Login(CitiesManager.Core.DTO.LoginDTO)">
+            <summary>
+            
+            </summary>
+            <param name="login"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CitiesManager.WebAPI.Controllers.v1.AccountController.Logout">
+            <summary>
+            
+            </summary>
+            <param name="logout"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
